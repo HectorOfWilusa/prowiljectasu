@@ -1,9 +1,9 @@
 {
-  "son_guncelleme": "2026-12-25 16:10:52",
+  "son_guncelleme": "2026-12-28 17:39:53",
   "sifrelenen_dosyalar": {
-    "fonlar": false,
+    "fonlar": true,
     "portfoy": true,
-    "kategori": false,
+    "kategori": true,
     "islemler": true,
     "aktiflik": true
   }
